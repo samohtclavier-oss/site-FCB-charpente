@@ -410,3 +410,10 @@ img { max-width: 100%; }
   .scene-3d { animation: apparition-douce .8s ease both; }
 }
 .webgl .hero-scene[data-scene-3d] > img { visibility: hidden; }
+
+/* Photos (Unsplash) */
+.essence-photo { display: block; width: calc(100% + 48px); margin: -24px -24px 18px; height: auto; aspect-ratio: 2 / 1; object-fit: cover; }
+.essences li { overflow: hidden; }
+.page-illus figcaption, .reference figcaption { padding: 6px 10px; font-size: .8125rem; background: var(--noir); color: var(--gris-clair); }
+.reference figure img { aspect-ratio: 3 / 2; object-fit: cover; }
+.trade-illus { background: var(--noir-2); }

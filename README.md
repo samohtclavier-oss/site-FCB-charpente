@@ -17,4 +17,4 @@ Le mode d'emploi complet (modifier un texte, ajouter une réalisation, brancher 
 - Formulaire de devis : remplacer `VOTRE_ID_FORMSPREE` dans `index.html` (GUIDE.md, 1a).
 - Google Analytics : remplacer `G-XXXXXXXXXX` en haut de `main.js` (GUIDE.md, 1b).
 - Domaine fcbcharpentes.fr : zone DNS puis réglage GitHub Pages (GUIDE.md, 1c).
-- Photos : le site utilise des illustrations dessinées ; des photos de chantier pourront les remplacer (GUIDE.md, partie 4).
+- Photos : les pages savoir-faire, les essences et les réalisations utilisent des photos d'illustration Unsplash (licence Unsplash, crédit dans les mentions légales). Elles ne montrent pas les chantiers de FCB Charpentes : à remplacer par de vraies photos de l'usine et des chantiers dès que possible (GUIDE.md, partie 4). Les adresses des photos sont dans les pages HTML (`images.unsplash.com/...`).
