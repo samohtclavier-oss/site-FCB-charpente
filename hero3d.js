@@ -333,7 +333,7 @@ function demarrer() {
   const finPortiques = debutPortique(4);
   const debutPannes = (b) => debutPortique(b + 1) + 3.0;
   const debutCouverture = debutPannes(2) + 1.6;
-  const COUVERTS = [[0, -1], [1, -1], [2, -1]]; // travée, versant : seul le versant arrière est couvert, la charpente reste visible
+  const COUVERTS = [[0, -1], [1, -1], [2, -1], [0, 1], [1, 1], [2, 1]]; // travée, versant : versant arrière puis versant avant
   const FIN = debutCouverture + COUVERTS.length * 0.45 + 1.2;
   const REPOS_CROCHET = v(17, 6, -12.5); // flèche inclinée, crochet relevé près de la grue
 
