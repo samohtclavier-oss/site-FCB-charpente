@@ -417,3 +417,5 @@ img { max-width: 100%; }
 .page-illus figcaption, .reference figcaption { padding: 6px 10px; font-size: .8125rem; background: var(--noir); color: var(--gris-clair); }
 .reference figure img { aspect-ratio: 3 / 2; object-fit: cover; }
 .trade-illus { background: var(--noir-2); }
+.essence-photo { max-width: none; }
+.section-light .essences li { background: var(--beton); }
