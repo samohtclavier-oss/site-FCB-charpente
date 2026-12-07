@@ -399,3 +399,14 @@ img { max-width: 100%; }
 /* Quatre savoir-faire : deux par ligne sur grand écran */
 .trades { grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); }
 .page-title { hyphens: auto; overflow-wrap: break-word; }
+
+/* Héros 3D : montage de la charpente (hero3d.js) */
+.hero-scene[data-scene-3d] { position: relative; aspect-ratio: 720 / 620; }
+.hero-scene[data-scene-3d] > img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.scene-3d { position: absolute; inset: 0; width: 100%; height: 100%; display: block;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 90%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 90%, transparent); }
+@media (prefers-reduced-motion: no-preference) {
+  .scene-3d { animation: apparition-douce .8s ease both; }
+}
+.webgl .hero-scene[data-scene-3d] > img { visibility: hidden; }

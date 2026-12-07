@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=1">
+<link rel="stylesheet" href="styles.css?v=2">
 <script src="main.js?v=1" defer></script>
 <script type="application/ld+json">
 {
@@ -45,6 +45,9 @@
  "areaServed": ["Pas-de-Calais", "Nord", "Hauts-de-France"]
 }
 </script>
+<script>try{var c=document.createElement("canvas");if(c.getContext("webgl2")||c.getContext("webgl"))document.documentElement.classList.add("webgl")}catch(e){}</script>
+<link rel="modulepreload" href="vendor/three.module.min.js">
+<script type="module" src="hero3d.js?v=1"></script>
 </head>
 <body>
 
@@ -82,40 +85,8 @@
         <a class="btn btn-ligne btn-lg" href="#savoir-faire">Notre savoir-faire</a>
       </div>
     </div>
-    <div class="hero-scene">
-<svg class="scene" viewBox="0 0 720 620" role="img" aria-labelledby="scene-titre">
-<title id="scene-titre">Une charpente en lamellé-collé s&#39;assemble pièce par pièce : poteaux, arbalétriers, pannes puis couverture</title>
-<g class="arriere" style="--d:5.6s"><polyline points="220,502 220,299 430,139 640,299 640,502" fill="none" stroke="#2B1D14" stroke-opacity="0.35" stroke-width="26" stroke-linejoin="round"/><polyline points="220,502 220,299 430,139 640,299 640,502" fill="none" stroke="#F3D29B" stroke-opacity="0.35" stroke-width="18" stroke-linejoin="round"/></g>
-<g class="arriere" style="--d:5.9s"><polyline points="185,525 185,322 395,162 605,322 605,525" fill="none" stroke="#2B1D14" stroke-opacity="0.6" stroke-width="26" stroke-linejoin="round"/><polyline points="185,525 185,322 395,162 605,322 605,525" fill="none" stroke="#F3D29B" stroke-opacity="0.6" stroke-width="18" stroke-linejoin="round"/></g>
-<rect class="massif" style="--i:0" x="140" y="540" width="50" height="20" fill="#ECE1CC" stroke="#2B1D14" stroke-width="3"/>
-<rect class="massif" style="--i:1" x="560" y="540" width="50" height="20" fill="#ECE1CC" stroke="#2B1D14" stroke-width="3"/>
-<g class="piece" style="--d:.5s"><rect x="150" y="340" width="30" height="208" fill="#F3D29B" stroke="#2B1D14" stroke-width="3"/><line x1="156.0" y1="342" x2="156.0" y2="546" stroke="#B37A35" stroke-width="1.4"/><line x1="162.0" y1="342" x2="162.0" y2="546" stroke="#B37A35" stroke-width="1.4"/><line x1="168.0" y1="342" x2="168.0" y2="546" stroke="#B37A35" stroke-width="1.4"/><line x1="174.0" y1="342" x2="174.0" y2="546" stroke="#B37A35" stroke-width="1.4"/></g>
-<g class="piece" style="--d:1.2s"><rect x="540" y="340" width="30" height="208" fill="#F3D29B" stroke="#2B1D14" stroke-width="3"/><line x1="546.0" y1="342" x2="546.0" y2="546" stroke="#B37A35" stroke-width="1.4"/><line x1="552.0" y1="342" x2="552.0" y2="546" stroke="#B37A35" stroke-width="1.4"/><line x1="558.0" y1="342" x2="558.0" y2="546" stroke="#B37A35" stroke-width="1.4"/><line x1="564.0" y1="342" x2="564.0" y2="546" stroke="#B37A35" stroke-width="1.4"/></g>
-<g class="piece" style="--d:2.1s"><g transform="translate(150 345) rotate(-37.30)"><rect x="-6" y="0" width="272.0" height="30" fill="#F3D29B" stroke="#2B1D14" stroke-width="3"/><line x1="-4" y1="6.0" x2="264.0075756488817" y2="6.0" stroke="#B37A35" stroke-width="1.4"/><line x1="-4" y1="12.0" x2="264.0075756488817" y2="12.0" stroke="#B37A35" stroke-width="1.4"/><line x1="-4" y1="18.0" x2="264.0075756488817" y2="18.0" stroke="#B37A35" stroke-width="1.4"/><line x1="-4" y1="24.0" x2="264.0075756488817" y2="24.0" stroke="#B37A35" stroke-width="1.4"/></g></g>
-<g class="piece" style="--d:2.8s"><g transform="translate(720 0) scale(-1 1)"><g transform="translate(150 345) rotate(-37.30)"><rect x="-6" y="0" width="272.0" height="30" fill="#F3D29B" stroke="#2B1D14" stroke-width="3"/><line x1="-4" y1="6.0" x2="264.0075756488817" y2="6.0" stroke="#B37A35" stroke-width="1.4"/><line x1="-4" y1="12.0" x2="264.0075756488817" y2="12.0" stroke="#B37A35" stroke-width="1.4"/><line x1="-4" y1="18.0" x2="264.0075756488817" y2="18.0" stroke="#B37A35" stroke-width="1.4"/><line x1="-4" y1="24.0" x2="264.0075756488817" y2="24.0" stroke="#B37A35" stroke-width="1.4"/></g></g></g>
-<g class="panne" style="--d:3.7s"><rect x="346" y="186" width="28" height="34" fill="#2B1D14"/><circle cx="355" cy="196" r="2.5" fill="#F3D29B"/><circle cx="365" cy="196" r="2.5" fill="#F3D29B"/><circle cx="355" cy="210" r="2.5" fill="#F3D29B"/><circle cx="365" cy="210" r="2.5" fill="#F3D29B"/></g>
-<g class="panne" style="--d:3.85s"><rect x="146" y="352" width="38" height="26" fill="#2B1D14"/></g>
-<g class="panne" style="--d:3.95s"><rect x="536" y="352" width="38" height="26" fill="#2B1D14"/></g>
-<g class="panne" style="--d:4.10s"><rect x="156.5" y="312.8" width="18" height="18" fill="#F3D29B" stroke="#2B1D14" stroke-width="3" transform="rotate(-37.3 165.5 321.8)"/></g>
-<g class="panne" style="--d:4.19s"><rect x="545.5" y="312.8" width="18" height="18" fill="#F3D29B" stroke="#2B1D14" stroke-width="3" transform="rotate(-37.3 554.5 321.8)"/></g>
-<g class="panne" style="--d:4.28s"><rect x="198.5" y="280.8" width="18" height="18" fill="#F3D29B" stroke="#2B1D14" stroke-width="3" transform="rotate(-37.3 207.5 289.8)"/></g>
-<g class="panne" style="--d:4.37s"><rect x="503.5" y="280.8" width="18" height="18" fill="#F3D29B" stroke="#2B1D14" stroke-width="3" transform="rotate(-37.3 512.5 289.8)"/></g>
-<g class="panne" style="--d:4.46s"><rect x="240.5" y="248.8" width="18" height="18" fill="#F3D29B" stroke="#2B1D14" stroke-width="3" transform="rotate(-37.3 249.5 257.8)"/></g>
-<g class="panne" style="--d:4.55s"><rect x="461.5" y="248.8" width="18" height="18" fill="#F3D29B" stroke="#2B1D14" stroke-width="3" transform="rotate(-37.3 470.5 257.8)"/></g>
-<g class="panne" style="--d:4.64s"><rect x="282.5" y="216.8" width="18" height="18" fill="#F3D29B" stroke="#2B1D14" stroke-width="3" transform="rotate(-37.3 291.5 225.8)"/></g>
-<g class="panne" style="--d:4.73s"><rect x="419.5" y="216.8" width="18" height="18" fill="#F3D29B" stroke="#2B1D14" stroke-width="3" transform="rotate(-37.3 428.5 225.8)"/></g>
-<g class="panne" style="--d:4.82s"><rect x="324.5" y="184.8" width="18" height="18" fill="#F3D29B" stroke="#2B1D14" stroke-width="3" transform="rotate(-37.3 333.5 193.8)"/></g>
-<g class="panne" style="--d:4.91s"><rect x="377.5" y="184.8" width="18" height="18" fill="#F3D29B" stroke="#2B1D14" stroke-width="3" transform="rotate(-37.3 386.5 193.8)"/></g>
-<path class="couverture" style="--d:5.1s" d="M116.0 343.3 L360.0 157.3 L604.0 343.3" fill="none" stroke="#2B1D14" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"/>
-<rect x="600" y="532" width="110" height="20" fill="#F3D29B" stroke="#2B1D14" stroke-width="3"/><line x1="602" y1="538.7" x2="708" y2="538.7" stroke="#B37A35" stroke-width="1.4"/><line x1="602" y1="545.3" x2="708" y2="545.3" stroke="#B37A35" stroke-width="1.4"/><rect x="604" y="510" width="102" height="20" fill="#F3D29B" stroke="#2B1D14" stroke-width="3"/><line x1="606" y1="516.7" x2="704" y2="516.7" stroke="#B37A35" stroke-width="1.4"/><line x1="606" y1="523.3" x2="704" y2="523.3" stroke="#B37A35" stroke-width="1.4"/><rect x="608" y="488" width="94" height="20" fill="#F3D29B" stroke="#2B1D14" stroke-width="3"/><line x1="610" y1="494.7" x2="700" y2="494.7" stroke="#B37A35" stroke-width="1.4"/><line x1="610" y1="501.3" x2="700" y2="501.3" stroke="#B37A35" stroke-width="1.4"/>
-<path class="copeau" style="--d:1.25s;--x:-30px" d="M165 548 q6 -8 12 0 q-6 6 -10 2" fill="none" stroke="#B37A35" stroke-width="2.5"/>
-<path class="copeau" style="--d:1.3s;--x:26px" d="M175 548 q6 -8 12 0 q-6 6 -10 2" fill="none" stroke="#B37A35" stroke-width="2.5"/>
-<path class="copeau" style="--d:1.95s;--x:-26px" d="M555 548 q6 -8 12 0 q-6 6 -10 2" fill="none" stroke="#B37A35" stroke-width="2.5"/>
-<path class="copeau" style="--d:2.0s;--x:30px" d="M565 548 q6 -8 12 0 q-6 6 -10 2" fill="none" stroke="#B37A35" stroke-width="2.5"/>
-<circle class="eclat" cx="360" cy="200" r="90" fill="#fff"/>
-<g class="etincelles" fill="#fff"><path d="M300 137 L303.6 146.4 L313 150 L303.6 153.6 L300 163 L296.4 153.6 L287 150 L296.4 146.4z"/><path d="M420 124 L424.5 135.5 L436 140 L424.5 144.5 L420 156 L415.5 144.5 L404 140 L415.5 135.5z"/><path d="M360 99 L363.1 106.9 L371 110 L363.1 113.1 L360 121 L356.9 113.1 L349 110 L356.9 106.9z"/><path d="M250 201 L252.5 207.5 L259 210 L252.5 212.5 L250 219 L247.5 212.5 L241 210 L247.5 207.5z"/><path d="M470 205 L472.8 212.2 L480 215 L472.8 217.8 L470 225 L467.2 217.8 L460 215 L467.2 212.2z"/></g>
-<rect x="0" y="560" width="720" height="60" fill="#2B1D14"/>
-</svg>
+    <div class="hero-scene" data-scene-3d>
+      <img src="illustrations/charpente-montee.png" alt="Charpente en lamellé-collé en cours de montage : portiques posés sur leurs ferrures, pannes, contreventement et couverture en bac acier" width="1076" height="928">
     </div>
   </div>
   <div class="hero-chiffres">
